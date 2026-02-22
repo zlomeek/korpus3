@@ -1,0 +1,27 @@
+.card {
+    border: 1px solid #eaeaea;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.5);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.details {
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.details p {
+    margin: 0.25rem 0;
+}
